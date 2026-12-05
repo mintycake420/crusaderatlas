@@ -4445,7 +4445,7 @@
         "category": "major_castle",
         "territory": "Golan Heights",
         "modern_location": "Mount Hermon foothills, Golan Heights",
-        "lordship": "Lordship of Maron",
+        "lordship": null,
         "coordinate_precision": "exact",
         "description": "Nimrod Fortress is the largest medieval castle in the region, a long, narrow stronghold strung along a rocky ridge at 800 metres elevation on the south-western slopes of Mount Hermon. It was begun in 1229 by al-Aziz 'Uthman, son of the Ayyubid sultan al-Adil, specifically to block a Crusader advance on Damascus through the Banias gap. The Mamluks later expanded it into one of the most elaborate fortresses of the thirteenth century, with huge rectangular towers, secret postern gates, a keep, and long inscriptions carved into its walls. Although it was built by the enemies of the Crusaders rather than by them, it is inseparable from the military history of the late Crusader period and today dominates the view above Banias in the Golan Heights national park system.",
         "fortification": {
@@ -4481,7 +4481,7 @@
         "category": "urban",
         "territory": "Golan Heights",
         "modern_location": "Banias, Golan Heights",
-        "lordship": "Lordship of Maron",
+        "lordship": null,
         "coordinate_precision": "exact",
         "description": "Banias — Belinas to the Franks — lies at the foot of Mount Hermon where one of the main sources of the Jordan emerges. A strategically vital frontier town, it changed hands several times in the twelfth century between the kingdom and Damascus before being finally lost in 1164. Walls, gates and the base of a small castle survive in the archaeological park, alongside earlier Roman and Hellenistic remains.",
         "fortification": {
@@ -4616,7 +4616,7 @@
         "category": "major_castle",
         "territory": "Jordan",
         "modern_location": "Ajloun, northern Jordan",
-        "lordship": "Lordship of Oultrejordain",
+        "lordship": "Lordship of Suhete",
         "coordinate_precision": "exact",
         "description": "Ajloun is the great Ayyubid castle, built specifically as the answer to the Crusader fortresses across the Jordan. Saladin's general 'Izz ad-Din Usama, governor of the Ajloun region, began the work in 1184 to control the iron mines of the surrounding hills, to dominate the northern caravan road from Damascus to Egypt, and — above all — to block the Frankish lords of Belvoir and Kawkab from raiding into the rich agricultural land of the Sawad. A square inner keep with four corner towers was expanded after Hattin into a much larger irregular fortress, the towers rebuilt with the prow-shaped bossed masonry characteristic of late Ayyubid work. Held by the Mamluks after Saladin's dynasty fell, the castle was wrecked by the Mongols in 1260 and then rebuilt yet again. Most of the Ayyubid and Mamluk fabric survives today as one of the best-preserved medieval fortresses in Jordan.",
         "fortification": {
@@ -5911,7 +5911,7 @@
         "category": "major_castle",
         "territory": "Syria",
         "modern_location": "Qalaat al-Madiq, Hama Governorate, Syria",
-        "lordship": "Principality of Antioch",
+        "lordship": null,
         "coordinate_precision": "exact",
         "description": "The medieval fortress of Afamiyya, crowning the acropolis mound above the ruins of classical Apamea on the edge of the Ghab plain. The Nizari Ismailis briefly bought the citadel in 1106, only for Tancred of Antioch to oust them within months — likely the first military clash between the Assassins and the Franks — and Frankish Apamea then anchored the principality's farthest south-eastern frontier for four decades, enduring the raids of Usama ibn Munqidh's kinsmen from neighbouring Shaizar. It returned to Muslim control in 1149, in the aftermath of Nur ad-Din's victory at Inab, and the present fortress walls are largely Nur ad-Din's work. The walled hilltop remains an inhabited village today.",
         "fortification": {
@@ -6019,7 +6019,7 @@
         "category": "major_castle",
         "territory": "Syria",
         "modern_location": "Harim (Harem), Idlib Governorate, Syria",
-        "lordship": "Principality of Antioch",
+        "lordship": null,
         "coordinate_precision": "approximate",
         "description": "The fortress town of Harenc, guarding the eastern approaches to Antioch beyond the Orontes. Fortified by the Byzantines after 959 and taken by the crusaders in 1097, it served the principality as its chief eastern outpost for half a century. Nur ad-Din took it in 1149 after his victory at Inab; Baldwin III recovered it in 1158, and it was lost for good on 12 August 1164, when Nur ad-Din crushed the combined relief army at the Battle of Harim and led Prince Bohemond III, Raymond III of Tripoli, Hugh VIII of Lusignan, and Joscelin III into captivity. Rebuilt under the Ayyubid al-Zahir Ghazi, the town and castle were largely destroyed by the Mongols under Hulagu in 1260; the surviving fabric on the citadel mound dates mainly from the era of the Muslim–Crusader wars.",
         "fortification": {
@@ -6340,7 +6340,7 @@
         "category": "battle",
         "territory": "Syria",
         "modern_location": "Harem, Idlib Governorate, Syria",
-        "lordship": "Principality of Antioch",
+        "lordship": null,
         "coordinate_precision": "approximate",
         "description": "On 12 August 1164, Nur ad-Din invested the strategic Frankish fortress of Harim (Harenc), which guarded the eastern approaches to Antioch. A combined relief army from the County of Tripoli, the Principality of Antioch, the Byzantine Empire, and Cilician Armenia marched to break the siege but was lured into a trap and annihilated. The casualties read like a roll-call of the Frankish north: Bohemond III of Antioch, Raymond III of Tripoli, Hugh VIII of Lusignan, and the Byzantine governor Constantine Coloman were all captured and held for ransom — Raymond III for almost ten years — while the Armenian prince Thoros II escaped the rout. The defeat at Harim was so catastrophic for the leadership of the entire northern Latin East that it permanently shifted the balance of power in Syria toward Nur ad-Din and made the eventual unification of Egypt and Syria under Saladin politically and militarily inevitable.",
         "fortification": null,
@@ -6405,7 +6405,7 @@
         "category": "battle",
         "territory": "Syria",
         "modern_location": "near Sarmada, Idlib Governorate, Syria",
-        "lordship": "Principality of Antioch",
+        "lordship": null,
         "coordinate_precision": "approximate",
         "description": "On 28 June 1119 the Artuqid ruler Ilghazi of Mardin caught the field army of the Principality of Antioch in camp near Sarmada, at a place afterwards known as the Ager Sanguinis — the Field of Blood. Roger of Salerno, regent of Antioch, was killed and his army annihilated; some seventy knights and five hundred soldiers were led into captivity. The eastern marches — al-Atharib, Zardana, Sarmin, Ma'arrat al-Nu'man, Kafr Tab — fell to Ilghazi in the aftermath, and though Baldwin II of Jerusalem checked him at Hab that August and assumed the regency of Antioch, the principality's power east of the Orontes never fully recovered. Sources differ on the exact battlefield; the marker follows the placement at Balat, south of Sarmada.",
         "fortification": null,

@@ -105,7 +105,7 @@ Each feature is a GeoJSON Polygon. Properties:
 |-------|------|-------------|
 | `id` | string | Kebab-case slug. Cross-referenced by the `lordship` field in `sites.geojson`. |
 | `name` | string | Lordship name |
-| `kind` | string | `"fief"`, `"great_fief"`, `"royal"`, `"sub_fief"`, `"crusader_state"`, `"water"`, or `"external_polity"` |
+| `kind` | string | `"fief"`, `"great_fief"`, `"royal"`, `"sub_fief"`, `"crusader_state"`, `"water"`, `"external_polity"`, or `"condominium"` (territory whose revenues were shared with a neighbouring power). Status is as of c. 1165. |
 | `capital` | string | Capital city or stronghold |
 | `parent` | string | Parent fief or `"Crown"` |
 | `style.fill` | string | Hex color for map rendering |

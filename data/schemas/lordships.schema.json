@@ -93,7 +93,7 @@
         },
         "kind": {
           "type": "string",
-          "enum": ["fief", "great_fief", "royal", "sub_fief", "crusader_state", "water", "external_polity"],
+          "enum": ["fief", "great_fief", "royal", "sub_fief", "crusader_state", "water", "external_polity", "condominium"],
           "description": "Administrative classification of the territory."
         },
         "capital": {

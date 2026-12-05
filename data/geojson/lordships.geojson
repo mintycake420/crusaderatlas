@@ -7,8 +7,8 @@
     "repository": "https://github.com/mintycake420/crusaderatlas",
     "license": "CC-BY-4.0",
     "version": "1.0.0",
-    "generated": "2026-06-04",
-    "record_count": 27
+    "generated": "2026-12-05",
+    "record_count": 28
   },
   "features": [
     {
@@ -17,7 +17,7 @@
         "id": "lordship-of-arsuf",
         "name": "Lordship of Arsuf",
         "kind": "fief",
-        "capital": "Subeibe / Banias",
+        "capital": "Arsuf (Arsur)",
         "parent": "Crown",
         "style": {
           "fill": "#d9bd42"
@@ -120,9 +120,9 @@
       "properties": {
         "id": "lordship-of-suhete",
         "name": "Lordship of Suhete",
-        "kind": "fief",
-        "capital": "Subeibe / Banias",
-        "parent": "Crown",
+        "kind": "condominium",
+        "capital": "Cave de Sueth (Habis Jaldak)",
+        "parent": null,
         "style": {
           "fill": "#d9bd42"
         },
@@ -135,12 +135,16 @@
         ],
         "lords": [],
         "lord_column_header": null,
-        "note": "As an economic condominium and frontier zone, the Suhete lacked a hereditary list of titled lords, being managed instead by institutional stakeholders."
+        "note": "As an economic condominium and frontier zone, the Suhete lacked a hereditary list of titled lords, being managed instead by institutional stakeholders. It is drawn as a shared frontier zone reaching south to the Zarqa river, not as Frankish territory; the Franks' strongpoint in it was the Cave de Sueth (Habis Jaldak)."
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
+            [
+              35.567576,
+              32.44178
+            ],
             [
               35.575529,
               32.628801
@@ -164,6 +168,22 @@
             [
               35.639648,
               32.90265
+            ],
+            [
+              35.65302,
+              33.03126
+            ],
+            [
+              35.636568,
+              33.035164
+            ],
+            [
+              35.63896,
+              33.0832
+            ],
+            [
+              35.63181,
+              33.127201
             ],
             [
               35.662994,
@@ -202,12 +222,284 @@
               32.813824
             ],
             [
-              35.775276,
-              32.728294
+              35.79305,
+              32.7458
             ],
             [
-              35.575529,
-              32.628801
+              35.833626,
+              32.7509
+            ],
+            [
+              35.916762,
+              32.747849
+            ],
+            [
+              35.930786,
+              32.726065
+            ],
+            [
+              35.928344,
+              32.712849
+            ],
+            [
+              35.957565,
+              32.558967
+            ],
+            [
+              35.987091,
+              32.519026
+            ],
+            [
+              35.990524,
+              32.472695
+            ],
+            [
+              35.990524,
+              32.429238
+            ],
+            [
+              35.965118,
+              32.38692
+            ],
+            [
+              35.996704,
+              32.301063
+            ],
+            [
+              36.03035,
+              32.213382
+            ],
+            [
+              36.03086,
+              32.14891
+            ],
+            [
+              36.022673,
+              32.15318
+            ],
+            [
+              36.02243,
+              32.160949
+            ],
+            [
+              36.01151,
+              32.167114
+            ],
+            [
+              36.01152,
+              32.173976
+            ],
+            [
+              35.997685,
+              32.18198
+            ],
+            [
+              35.992904,
+              32.191272
+            ],
+            [
+              35.996362,
+              32.194081
+            ],
+            [
+              35.993941,
+              32.203036
+            ],
+            [
+              35.975788,
+              32.20222
+            ],
+            [
+              35.964013,
+              32.187238
+            ],
+            [
+              35.9432,
+              32.19379
+            ],
+            [
+              35.936728,
+              32.1915
+            ],
+            [
+              35.9418,
+              32.187597
+            ],
+            [
+              35.925641,
+              32.19119
+            ],
+            [
+              35.918981,
+              32.186286
+            ],
+            [
+              35.916553,
+              32.19377
+            ],
+            [
+              35.899901,
+              32.200523
+            ],
+            [
+              35.902406,
+              32.211568
+            ],
+            [
+              35.879899,
+              32.218237
+            ],
+            [
+              35.867623,
+              32.215162
+            ],
+            [
+              35.869582,
+              32.209463
+            ],
+            [
+              35.865479,
+              32.205044
+            ],
+            [
+              35.859169,
+              32.20729
+            ],
+            [
+              35.857895,
+              32.200499
+            ],
+            [
+              35.848694,
+              32.200961
+            ],
+            [
+              35.850385,
+              32.196026
+            ],
+            [
+              35.841039,
+              32.197305
+            ],
+            [
+              35.834988,
+              32.190404
+            ],
+            [
+              35.813091,
+              32.191666
+            ],
+            [
+              35.807673,
+              32.186105
+            ],
+            [
+              35.794729,
+              32.191402
+            ],
+            [
+              35.787995,
+              32.185599
+            ],
+            [
+              35.780896,
+              32.184894
+            ],
+            [
+              35.778992,
+              32.1895
+            ],
+            [
+              35.75513,
+              32.182858
+            ],
+            [
+              35.708733,
+              32.18721
+            ],
+            [
+              35.697091,
+              32.184235
+            ],
+            [
+              35.689741,
+              32.188604
+            ],
+            [
+              35.690263,
+              32.184229
+            ],
+            [
+              35.682758,
+              32.183753
+            ],
+            [
+              35.679934,
+              32.19438
+            ],
+            [
+              35.675702,
+              32.192615
+            ],
+            [
+              35.663899,
+              32.200347
+            ],
+            [
+              35.657786,
+              32.19855
+            ],
+            [
+              35.658624,
+              32.192509
+            ],
+            [
+              35.645699,
+              32.189914
+            ],
+            [
+              35.63632,
+              32.193457
+            ],
+            [
+              35.637153,
+              32.186269
+            ],
+            [
+              35.626827,
+              32.183952
+            ],
+            [
+              35.621333,
+              32.17238
+            ],
+            [
+              35.604135,
+              32.168257
+            ],
+            [
+              35.60259,
+              32.153733
+            ],
+            [
+              35.582004,
+              32.137139
+            ],
+            [
+              35.572898,
+              32.113687
+            ],
+            [
+              35.55156,
+              32.10673
+            ],
+            [
+              35.55722,
+              32.289598
+            ],
+            [
+              35.567576,
+              32.44178
             ]
           ]
         ]
@@ -218,7 +510,7 @@
       "properties": {
         "id": "lordship-of-nablus",
         "name": "Lordship of Nablus",
-        "kind": "fief",
+        "kind": "royal",
         "capital": "Nablus",
         "parent": "Crown",
         "style": {
@@ -274,7 +566,7 @@
           }
         ],
         "lord_column_header": "Lord / Viscount",
-        "note": null
+        "note": "Shown as royal domain: after Philip of Milly exchanged Nablus for Oultrejourdain on 31 July 1161 it was held by the crown and governed by a royal viscount."
       },
       "geometry": {
         "type": "Polygon",
@@ -365,7 +657,7 @@
       "properties": {
         "id": "lordship-of-hebron",
         "name": "Lordship of Hebron",
-        "kind": "fief",
+        "kind": "royal",
         "capital": "Hebron",
         "parent": "Crown",
         "style": {
@@ -375,7 +667,7 @@
         "photo": null,
         "description": [
           "Hebron, known to the Franks as Castellion Saint Abraham, was one of the earliest seigneuries forged in the southern Judean hills. Governed initially by Geldemar Carpenel and Gerard of Avesnes immediately after the 1099 conquest, the territory vacillated frequently between seigneurial rule and direct royal control during the first half of the twelfth century. It functioned as a critical southern defense node protecting the approaches to Jerusalem and had its own sub-vassal, the Lordship of Beth Gibelin, created in 1149.",
-          "To optimize defensive logistics in a sparsely populated region, Beth Gibelin was swiftly transferred to the Knights Hospitaller, while the broader Lordship of Hebron was merged with the massive Lordship of Oultrejourdain in 1161, tying the defense of the southern hills to the trans-Jordanian frontier.",
+          "To optimize defensive logistics in a sparsely populated region, Beth Gibelin was swiftly transferred to the Knights Hospitaller, while Hebron itself was held in the royal demesne from 1149 until 1177, when the lordship was recreated for Raynald of Châtillon, lord of Oultrejourdain.",
           "Like much of the interior, it fell under Ayyubid control following 1187. Despite a brief reversion to royal domain status in 1191 during the Third Crusade, the region was entirely dismantled by the Khwarazmians in 1244, permanently erasing the Frankish presence."
         ],
         "lords": [
@@ -411,7 +703,7 @@
           }
         ],
         "lord_column_header": "Lord",
-        "note": null
+        "note": "Shown as royal domain: Hebron was held directly by the crown from 1149 until 1177, when the lordship was recreated for Raynald of Châtillon."
       },
       "geometry": {
         "type": "Polygon",
@@ -1047,16 +1339,12 @@
           }
         ],
         "lord_column_header": "Lord",
-        "note": null
+        "note": "Borders c. 1165: the lordship runs from the Zarqa river to the Red Sea, as in the royal grant to Philip of Milly of 31 July 1161."
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
-            [
-              35.087547,
-              29.533112
-            ],
             [
               35.181597,
               29.93098
@@ -1130,68 +1418,228 @@
               31.946667
             ],
             [
-              35.55722,
-              32.289598
+              35.55156,
+              32.10673
             ],
             [
-              35.567576,
-              32.44178
+              35.572898,
+              32.113687
             ],
             [
-              35.575529,
-              32.628801
+              35.582004,
+              32.137139
             ],
             [
-              35.70694,
-              32.697755
+              35.60259,
+              32.153733
             ],
             [
-              35.773888,
-              32.743392
+              35.604135,
+              32.168257
             ],
             [
-              35.833626,
-              32.7509
+              35.621333,
+              32.17238
             ],
             [
-              35.916762,
-              32.747849
+              35.626827,
+              32.183952
             ],
             [
-              35.930786,
-              32.726065
+              35.637153,
+              32.186269
             ],
             [
-              35.928344,
-              32.712849
+              35.636322,
+              32.193457
             ],
             [
-              35.957565,
-              32.558967
+              35.645699,
+              32.189914
             ],
             [
-              35.987091,
-              32.519026
+              35.658624,
+              32.192509
             ],
             [
-              35.990524,
-              32.472695
+              35.657786,
+              32.19855
             ],
             [
-              35.990524,
-              32.429238
+              35.663899,
+              32.200347
             ],
             [
-              35.965118,
-              32.38692
+              35.675702,
+              32.192615
             ],
             [
-              35.996704,
-              32.301063
+              35.679934,
+              32.194384
             ],
             [
-              36.03035,
-              32.213382
+              35.682758,
+              32.183753
+            ],
+            [
+              35.690263,
+              32.184229
+            ],
+            [
+              35.689741,
+              32.188604
+            ],
+            [
+              35.697091,
+              32.184235
+            ],
+            [
+              35.708733,
+              32.18721
+            ],
+            [
+              35.755126,
+              32.182858
+            ],
+            [
+              35.778992,
+              32.189498
+            ],
+            [
+              35.780896,
+              32.184894
+            ],
+            [
+              35.787995,
+              32.185599
+            ],
+            [
+              35.794729,
+              32.191402
+            ],
+            [
+              35.807673,
+              32.186105
+            ],
+            [
+              35.813091,
+              32.191666
+            ],
+            [
+              35.834988,
+              32.190404
+            ],
+            [
+              35.841039,
+              32.197305
+            ],
+            [
+              35.850385,
+              32.196026
+            ],
+            [
+              35.848694,
+              32.200961
+            ],
+            [
+              35.857895,
+              32.200499
+            ],
+            [
+              35.859169,
+              32.207291
+            ],
+            [
+              35.865479,
+              32.205044
+            ],
+            [
+              35.869582,
+              32.209463
+            ],
+            [
+              35.867623,
+              32.215162
+            ],
+            [
+              35.879899,
+              32.218237
+            ],
+            [
+              35.902406,
+              32.211568
+            ],
+            [
+              35.899901,
+              32.200523
+            ],
+            [
+              35.916553,
+              32.19377
+            ],
+            [
+              35.918981,
+              32.186286
+            ],
+            [
+              35.925641,
+              32.19119
+            ],
+            [
+              35.9418,
+              32.187597
+            ],
+            [
+              35.936728,
+              32.191504
+            ],
+            [
+              35.943199,
+              32.19379
+            ],
+            [
+              35.964013,
+              32.187238
+            ],
+            [
+              35.975788,
+              32.20222
+            ],
+            [
+              35.993941,
+              32.203036
+            ],
+            [
+              35.996362,
+              32.194081
+            ],
+            [
+              35.992904,
+              32.191272
+            ],
+            [
+              35.997685,
+              32.18198
+            ],
+            [
+              36.011523,
+              32.173976
+            ],
+            [
+              36.01151,
+              32.167114
+            ],
+            [
+              36.02243,
+              32.160949
+            ],
+            [
+              36.022673,
+              32.153182
+            ],
+            [
+              36.03086,
+              32.14891
             ],
             [
               36.031723,
@@ -1228,6 +1676,10 @@
             [
               35.087547,
               29.533112
+            ],
+            [
+              35.181597,
+              29.93098
             ]
           ]
         ]
@@ -1375,7 +1827,7 @@
       "properties": {
         "id": "county-of-jaffa-and-ascalon",
         "name": "County of Jaffa and Ascalon",
-        "kind": "great_fief",
+        "kind": "royal",
         "capital": "Jaffa",
         "parent": "Crown",
         "style": {
@@ -1441,7 +1893,7 @@
           }
         ],
         "lord_column_header": "Lord / Count",
-        "note": null
+        "note": "Shown as royal domain: in 1165 the county had no count. It passed to the crown when its count, Amalric, became king in 1163, and was not granted out again until 1176."
       },
       "geometry": {
         "type": "Polygon",
@@ -1602,16 +2054,12 @@
           }
         ],
         "lord_column_header": "Lord",
-        "note": null
+        "note": "Borders c. 1165: the frontier is drawn on the upper Jordan. Banias, east of the river, fell to Nur ad-Din in 1164 and lies outside it; Chastel Neuf (Hunin), west of the river, stayed Frankish until 1167."
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
-            [
-              35.507813,
-              33.075432
-            ],
             [
               35.433655,
               33.039752
@@ -1633,28 +2081,24 @@
               33.273235
             ],
             [
-              35.648575,
-              33.263379
+              35.62335,
+              33.26468
             ],
             [
-              35.745392,
-              33.313315
+              35.625514,
+              33.195605
             ],
             [
-              35.782772,
-              33.244321
+              35.610219,
+              33.167284
             ],
             [
-              35.662994,
-              33.127201
+              35.627097,
+              33.151602
             ],
             [
-              35.653012,
-              33.031257
-            ],
-            [
-              35.636568,
-              33.035164
+              35.62952,
+              33.141312
             ],
             [
               35.638962,
@@ -1687,6 +2131,10 @@
             [
               35.507813,
               33.075432
+            ],
+            [
+              35.433655,
+              33.039752
             ]
           ]
         ]
@@ -1697,9 +2145,9 @@
       "properties": {
         "id": "lordship-of-montfort",
         "name": "Lordship of Montfort",
-        "kind": "fief",
-        "capital": "Montfort",
-        "parent": "Teutonic Order",
+        "kind": "royal",
+        "capital": "Castellum Regis (Mi'ilya)",
+        "parent": "Crown",
         "style": {
           "fill": "#c98553"
         },
@@ -1748,7 +2196,7 @@
           }
         ],
         "lord_column_header": "Lord (Grand Master)",
-        "note": null
+        "note": "Shown as royal domain: in 1165 there was no lordship of Montfort. The district belonged to the royal castle of Castellum Regis (Mi'ilya), first recorded in 1160; the Teutonic Order built Montfort in the 1220s."
       },
       "geometry": {
         "type": "Polygon",
@@ -2218,7 +2666,7 @@
       "properties": {
         "id": "lordship-of-darum",
         "name": "Lordship of Darum",
-        "kind": "fief",
+        "kind": "royal",
         "capital": "Deir al-Balah",
         "parent": "Crown",
         "style": {
@@ -2239,7 +2687,7 @@
           }
         ],
         "lord_column_header": "Lord",
-        "note": "Prior to 1191, Darum was administered primarily as a royal fortress or managed by military orders rather than a hereditary lord."
+        "note": "Prior to 1191, Darum was administered primarily as a royal fortress or managed by military orders rather than a hereditary lord. It is shown as royal domain. The castle was built under King Amalric and is first recorded in 1170, so it may not yet have stood in 1165."
       },
       "geometry": {
         "type": "Polygon",
@@ -2551,8 +2999,8 @@
         "id": "st-george-of-labeyne",
         "name": "St George of Labeyne",
         "kind": "fief",
-        "capital": "Lydda",
-        "parent": "Bishop of Lydda",
+        "capital": "al-Bi'na (Deir al-Asad)",
+        "parent": "Crown",
         "style": {
           "fill": "#d694b8"
         },
@@ -2660,7 +3108,7 @@
       "properties": {
         "id": "seigneury-of-tyre",
         "name": "Seigneury of Tyre",
-        "kind": "great_fief",
+        "kind": "royal",
         "capital": "Tyre",
         "parent": "Crown",
         "style": {
@@ -2706,7 +3154,7 @@
           }
         ],
         "lord_column_header": "Lord",
-        "note": null
+        "note": "Shown as royal domain: in 1165 Tyre belonged to the crown, as it had since 1131, and was governed by a royal viscount."
       },
       "geometry": {
         "type": "Polygon",
@@ -3012,259 +3460,239 @@
           }
         ],
         "lord_column_header": "Count of Tripoli",
-        "note": "The County of Tripoli was independent of the Kingdom of Jerusalem but allied to it; its final decades were spent under the Antiochene Princes of Tripoli. Tripoli fell to the Mamluk sultan Qalawun on 27 April 1289, two years before the loss of Acre."
+        "note": "The County of Tripoli was independent of the Kingdom of Jerusalem but allied to it; its final decades were spent under the Antiochene Princes of Tripoli. Tripoli fell to the Mamluk sultan Qalawun on 27 April 1289, two years before the loss of Acre. Borders c. 1165: the inland frontier leaves out Rafaniya and Montferrand, lost in 1137, and the Beqaa valley."
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              35.709351,
-              33.824058
-            ],
-            [
-              35.828133,
-              33.820515
-            ],
-            [
-              35.930786,
-              33.797409
-            ],
-            [
-              36.010437,
-              33.822512
-            ],
-            [
-              36.069489,
-              33.859012
-            ],
-            [
-              36.221924,
-              33.980948
-            ],
-            [
-              36.221924,
-              34.143635
-            ],
-            [
-              36.232224,
-              34.225429
-            ],
-            [
-              36.26081,
-              34.303552
-            ],
-            [
-              36.293335,
-              34.359876
-            ],
-            [
-              36.333847,
-              34.413708
-            ],
-            [
-              36.438217,
-              34.518438
-            ],
-            [
-              36.46637,
-              34.652415
-            ],
-            [
-              36.464996,
-              34.720169
-            ],
-            [
-              36.47049,
-              34.787867
-            ],
-            [
-              36.588593,
-              34.841986
-            ],
-            [
-              36.631165,
-              34.864525
-            ],
-            [
-              36.66275,
-              34.885931
-            ],
-            [
-              36.673737,
-              34.932104
-            ],
-            [
-              36.651764,
-              34.9715
-            ],
-            [
-              36.629105,
-              34.991191
-            ],
-            [
-              36.595459,
-              35.001878
-            ],
-            [
-              36.55838,
-              35.003566
-            ],
-            [
-              36.524734,
-              34.994004
-            ],
-            [
-              36.436844,
-              34.959684
-            ],
-            [
-              36.35067,
-              34.984722
-            ],
-            [
-              36.315651,
-              34.984159
-            ],
-            [
-              36.280632,
-              34.979377
-            ],
-            [
-              36.228447,
-              34.990347
-            ],
-            [
-              36.187592,
-              34.977971
-            ],
-            [
-              36.115494,
-              34.977971
-            ],
-            [
-              36.149826,
-              35.086765
-            ],
-            [
-              36.146393,
-              35.109798
-            ],
-            [
-              36.1203,
-              35.133387
-            ],
-            [
-              36.116867,
-              35.209161
-            ],
-            [
-              36.102104,
-              35.236646
-            ],
-            [
-              36.087341,
-              35.248143
-            ],
-            [
-              36.068459,
-              35.258236
-            ],
-            [
-              36.031036,
-              35.248703
-            ],
-            [
-              35.988121,
-              35.216173
-            ],
-            [
-              35.928383,
-              35.162021
-            ],
-            [
-              35.893021,
-              35.113169
-            ],
-            [
-              35.871048,
-              35.062601
-            ],
-            [
-              35.880661,
-              35.013127
-            ],
-            [
-              35.871735,
-              34.963623
-            ],
-            [
-              35.859375,
-              34.914089
-            ],
-            [
-              35.867615,
-              34.865651
-            ],
-            [
-              35.918174,
-              34.792208
-            ],
-            [
-              35.965805,
-              34.674441
-            ],
-            [
-              35.990524,
-              34.554073
-            ],
-            [
-              35.809937,
-              34.473732
-            ],
-            [
-              35.70694,
-              34.380846
-            ],
-            [
-              35.676041,
-              34.348538
-            ],
-            [
-              35.658188,
-              34.290694
-            ],
-            [
-              35.623169,
-              34.223158
-            ],
-            [
-              35.633902,
-              34.202531
-            ],
-            [
-              35.631842,
-              34.139474
-            ],
-            [
-              35.577164,
-              33.945069
+              35.672923,
+              33.913204
             ],
             [
               35.638962,
               33.935385
             ],
             [
-              35.672923,
-              33.913204
+              35.577164,
+              33.945069
+            ],
+            [
+              35.631842,
+              34.139474
+            ],
+            [
+              35.633902,
+              34.202531
+            ],
+            [
+              35.623169,
+              34.223158
+            ],
+            [
+              35.658188,
+              34.290694
+            ],
+            [
+              35.676041,
+              34.348538
+            ],
+            [
+              35.70694,
+              34.380846
+            ],
+            [
+              35.809937,
+              34.473732
+            ],
+            [
+              35.990524,
+              34.554073
+            ],
+            [
+              35.965805,
+              34.674441
+            ],
+            [
+              35.918174,
+              34.792208
+            ],
+            [
+              35.867615,
+              34.865651
+            ],
+            [
+              35.859375,
+              34.914089
+            ],
+            [
+              35.871735,
+              34.963623
+            ],
+            [
+              35.873546,
+              34.978827
+            ],
+            [
+              35.881602,
+              34.992865
+            ],
+            [
+              35.895356,
+              35.006781
+            ],
+            [
+              35.900564,
+              35.021918
+            ],
+            [
+              35.887869,
+              35.061347
+            ],
+            [
+              35.887869,
+              35.109198
+            ],
+            [
+              35.8883,
+              35.11
+            ],
+            [
+              36.14617,
+              35.11
+            ],
+            [
+              36.149826,
+              35.086765
+            ],
+            [
+              36.115494,
+              34.977971
+            ],
+            [
+              36.187592,
+              34.977971
+            ],
+            [
+              36.228447,
+              34.990347
+            ],
+            [
+              36.2784,
+              34.97985
+            ],
+            [
+              36.2784,
+              34.9773
+            ],
+            [
+              36.2955,
+              34.9594
+            ],
+            [
+              36.3153,
+              34.9543
+            ],
+            [
+              36.3601,
+              34.9704
+            ],
+            [
+              36.3754,
+              34.938
+            ],
+            [
+              36.3883,
+              34.8717
+            ],
+            [
+              36.4031,
+              34.86
+            ],
+            [
+              36.3194,
+              34.7524
+            ],
+            [
+              36.3136,
+              34.6821
+            ],
+            [
+              36.267,
+              34.6096
+            ],
+            [
+              36.272,
+              34.5516
+            ],
+            [
+              36.2072,
+              34.4895
+            ],
+            [
+              36.2151,
+              34.3721
+            ],
+            [
+              36.2073,
+              34.3195
+            ],
+            [
+              36.1535,
+              34.2942
+            ],
+            [
+              36.0626,
+              34.2269
+            ],
+            [
+              36.0276,
+              34.1689
+            ],
+            [
+              35.9829,
+              34.1409
+            ],
+            [
+              35.9561,
+              34.0859
+            ],
+            [
+              35.9483,
+              34.0451
+            ],
+            [
+              35.9032,
+              34.0175
+            ],
+            [
+              35.8616,
+              33.955
+            ],
+            [
+              35.8493,
+              33.8969
+            ],
+            [
+              35.8493,
+              33.81575
+            ],
+            [
+              35.828133,
+              33.820515
+            ],
+            [
+              35.709351,
+              33.824058
             ],
             [
               35.701447,
               33.886662
             ],
             [
-              35.709351,
-              33.824058
+              35.672923,
+              33.913204
             ]
           ]
         ]
@@ -4021,6 +4449,914 @@
             [
               34.285583,
               30.7076
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "principality-of-antioch",
+        "name": "Principality of Antioch",
+        "kind": "crusader_state",
+        "capital": "Antioch (Antiochia)",
+        "parent": null,
+        "style": {
+          "fill": "#cbd0ec"
+        },
+        "coat_of_arms": "Antioch.png",
+        "photo": null,
+        "description": [
+          "The Principality of Antioch was founded in 1098, during the First Crusade, after the great siege in which Bohemond of Taranto arranged the entry of his men through a tower held by the Armenian guard Firouz. Bohemond kept the city in defiance of the crusaders' oath to the Byzantine emperor, and the Norman house he founded — descended from Robert Guiscard of Apulia — ruled in Antioch for a hundred and seventy years. At its height in the first half of the twelfth century the principality stretched from the Amanus mountains and the gulf of Alexandretta down the Syrian coast past Latakia and Jabala to Valania, and inland across the Orontes to Harim and Apamea.",
+          "Antioch's history was shaped by two pressures no other Crusader state felt so strongly: the claims of Byzantium and the power of Aleppo. The Treaty of Devol (1108) would have made the principality an imperial fief, and though Tancred repudiated it, John II Komnenos twice appeared before the walls in force (1137, 1142) and Manuel I held the principality as a Byzantine protectorate from 1158 until his death in 1180. On the eastern frontier, the catastrophe of the Field of Blood (1119) cost Antioch its regent and its field army; Zengi stripped away the marches beyond the Orontes in the 1130s; and Nur ad-Din's victory at Inab in 1149, where Prince Raymond of Poitiers fell, ended Antiochene power east of the river. Saladin's campaign of 1188 then reduced the principality to little more than Antioch itself and its port of Saint Symeon, with the Hospitaller fortress of Margat and the patriarch's castle at Cursat holding out as islands.",
+          "In its final century the principality was ruled in union with the County of Tripoli by Bohemond IV and his heirs; backed by the commune of Antioch, the military orders, and the Italian merchants, Bohemond won the long War of the Antiochene Succession (1201–1219) against his Armenian-backed nephew Raymond-Roupen. The city fell to the Mamluk sultan Baibars on 18 May 1268 in one of the most terrible sacks of the age, and the principality was extinguished: Baghras was abandoned at once, Cursat capitulated in 1275, and recovered Latakia — the last fragment of the old principality — held out until 1287."
+        ],
+        "lords": [
+          {
+            "name": "Bohemond I",
+            "reign": "1098–1111",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bohemond_I_of_Antioch"
+          },
+          {
+            "name": "Tancred (regent)",
+            "reign": "1101–1103, 1104–1112",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tancred,_Prince_of_Galilee"
+          },
+          {
+            "name": "Roger of Salerno (regent)",
+            "reign": "1112–1119",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roger_of_Salerno"
+          },
+          {
+            "name": "Baldwin II of Jerusalem (regent)",
+            "reign": "1119–1126",
+            "wikipedia": "https://en.wikipedia.org/wiki/Baldwin_II_of_Jerusalem"
+          },
+          {
+            "name": "Bohemond II",
+            "reign": "1126–1130",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bohemond_II_of_Antioch"
+          },
+          {
+            "name": "Constance",
+            "reign": "1130–1163",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constance_of_Antioch"
+          },
+          {
+            "name": "Raymond of Poitiers",
+            "reign": "1136–1149",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raymond_of_Poitiers"
+          },
+          {
+            "name": "Raynald of Châtillon",
+            "reign": "1153–1160/61",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raynald_of_Ch%C3%A2tillon"
+          },
+          {
+            "name": "Bohemond III",
+            "reign": "1163–1201",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bohemond_III_of_Antioch"
+          },
+          {
+            "name": "Bohemond IV",
+            "reign": "1201–1216, 1219–1233",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bohemond_IV_of_Antioch"
+          },
+          {
+            "name": "Raymond-Roupen",
+            "reign": "1216–1219",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raymond-Roupen"
+          },
+          {
+            "name": "Bohemond V",
+            "reign": "1233–1252",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bohemond_V_of_Antioch"
+          },
+          {
+            "name": "Bohemond VI",
+            "reign": "1252–1268",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bohemond_VI_of_Antioch"
+          }
+        ],
+        "lord_column_header": "Prince of Antioch",
+        "note": "Borders c. 1165. The eastern frontier is drawn on the Orontes: Apamea and the other lands beyond the river were lost in 1149, and Harim, regained in 1158, fell again in August 1164. North of the Iron Bridge the line crosses the former Lake of Antioch and follows the Kara Su, keeping the Templar castles of Baghras and Trapessac inside. The Margat–Valania coastal march is shown with Antioch, whose Mazoir lords held it until its sale to the Hospitallers in 1186; the border with the County of Tripoli runs just north of Maraclea. Antioch itself fell to Baibars on 18 May 1268."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.894216,
+              35.12108
+            ],
+            [
+              35.9345,
+              35.180569
+            ],
+            [
+              35.962413,
+              35.197943
+            ],
+            [
+              35.953298,
+              35.224799
+            ],
+            [
+              35.915294,
+              35.287909
+            ],
+            [
+              35.928966,
+              35.321479
+            ],
+            [
+              35.9205,
+              35.338528
+            ],
+            [
+              35.916677,
+              35.403306
+            ],
+            [
+              35.918956,
+              35.41767
+            ],
+            [
+              35.860606,
+              35.479071
+            ],
+            [
+              35.830089,
+              35.493476
+            ],
+            [
+              35.825857,
+              35.503323
+            ],
+            [
+              35.81837,
+              35.508938
+            ],
+            [
+              35.781261,
+              35.499579
+            ],
+            [
+              35.770518,
+              35.504218
+            ],
+            [
+              35.778087,
+              35.541164
+            ],
+            [
+              35.737071,
+              35.561672
+            ],
+            [
+              35.743337,
+              35.582099
+            ],
+            [
+              35.723399,
+              35.575914
+            ],
+            [
+              35.723399,
+              35.582099
+            ],
+            [
+              35.743419,
+              35.587958
+            ],
+            [
+              35.763357,
+              35.598293
+            ],
+            [
+              35.778494,
+              35.612738
+            ],
+            [
+              35.784353,
+              35.630561
+            ],
+            [
+              35.782074,
+              35.64175
+            ],
+            [
+              35.773204,
+              35.655463
+            ],
+            [
+              35.771169,
+              35.667792
+            ],
+            [
+              35.776622,
+              35.675116
+            ],
+            [
+              35.800059,
+              35.681464
+            ],
+            [
+              35.840343,
+              35.747463
+            ],
+            [
+              35.840099,
+              35.770819
+            ],
+            [
+              35.835948,
+              35.789984
+            ],
+            [
+              35.81186,
+              35.835395
+            ],
+            [
+              35.798595,
+              35.849677
+            ],
+            [
+              35.846853,
+              35.847235
+            ],
+            [
+              35.87086,
+              35.851793
+            ],
+            [
+              35.881033,
+              35.866685
+            ],
+            [
+              35.885265,
+              35.885972
+            ],
+            [
+              35.922699,
+              35.931586
+            ],
+            [
+              35.966075,
+              35.993638
+            ],
+            [
+              35.976736,
+              36.000963
+            ],
+            [
+              35.975434,
+              36.0185
+            ],
+            [
+              35.948416,
+              36.087836
+            ],
+            [
+              35.852224,
+              36.213528
+            ],
+            [
+              35.840994,
+              36.244534
+            ],
+            [
+              35.798595,
+              36.281684
+            ],
+            [
+              35.787364,
+              36.304267
+            ],
+            [
+              35.788748,
+              36.320258
+            ],
+            [
+              35.824474,
+              36.36107
+            ],
+            [
+              35.834239,
+              36.366278
+            ],
+            [
+              35.856781,
+              36.369778
+            ],
+            [
+              35.861827,
+              36.373521
+            ],
+            [
+              35.873546,
+              36.397691
+            ],
+            [
+              35.908458,
+              36.418158
+            ],
+            [
+              35.918712,
+              36.448188
+            ],
+            [
+              35.942393,
+              36.464342
+            ],
+            [
+              35.990245,
+              36.479641
+            ],
+            [
+              36.044932,
+              36.537665
+            ],
+            [
+              36.055431,
+              36.538275
+            ],
+            [
+              36.162934,
+              36.593411
+            ],
+            [
+              36.178722,
+              36.59634
+            ],
+            [
+              36.189138,
+              36.60399
+            ],
+            [
+              36.201182,
+              36.621975
+            ],
+            [
+              36.216156,
+              36.657782
+            ],
+            [
+              36.2823,
+              36.6497
+            ],
+            [
+              36.3243,
+              36.8302
+            ],
+            [
+              36.3275,
+              36.8989
+            ],
+            [
+              36.3173,
+              36.9309
+            ],
+            [
+              36.3288,
+              36.9523
+            ],
+            [
+              36.3594,
+              36.9759
+            ],
+            [
+              36.4435,
+              37.0202
+            ],
+            [
+              36.5429,
+              37.0569
+            ],
+            [
+              36.5553,
+              36.8977
+            ],
+            [
+              36.58991,
+              36.66915
+            ],
+            [
+              36.589274,
+              36.668876
+            ],
+            [
+              36.565152,
+              36.66363
+            ],
+            [
+              36.587858,
+              36.661794
+            ],
+            [
+              36.545066,
+              36.650063
+            ],
+            [
+              36.507572,
+              36.64634
+            ],
+            [
+              36.52096,
+              36.644774
+            ],
+            [
+              36.503237,
+              36.643682
+            ],
+            [
+              36.504333,
+              36.636181
+            ],
+            [
+              36.48205,
+              36.627769
+            ],
+            [
+              36.456128,
+              36.599
+            ],
+            [
+              36.435954,
+              36.58861
+            ],
+            [
+              36.429584,
+              36.578015
+            ],
+            [
+              36.431468,
+              36.563176
+            ],
+            [
+              36.427519,
+              36.556788
+            ],
+            [
+              36.430833,
+              36.554237
+            ],
+            [
+              36.424861,
+              36.551471
+            ],
+            [
+              36.416692,
+              36.533279
+            ],
+            [
+              36.411745,
+              36.501263
+            ],
+            [
+              36.387243,
+              36.468409
+            ],
+            [
+              36.3531,
+              36.45844
+            ],
+            [
+              36.351694,
+              36.243638
+            ],
+            [
+              36.361057,
+              36.238381
+            ],
+            [
+              36.368854,
+              36.242303
+            ],
+            [
+              36.36539,
+              36.238135
+            ],
+            [
+              36.369756,
+              36.235018
+            ],
+            [
+              36.37536,
+              36.238562
+            ],
+            [
+              36.367832,
+              36.229533
+            ],
+            [
+              36.37943,
+              36.22817
+            ],
+            [
+              36.372463,
+              36.224958
+            ],
+            [
+              36.372734,
+              36.220779
+            ],
+            [
+              36.389425,
+              36.219102
+            ],
+            [
+              36.38118,
+              36.215618
+            ],
+            [
+              36.389777,
+              36.215103
+            ],
+            [
+              36.387703,
+              36.206919
+            ],
+            [
+              36.39186,
+              36.210461
+            ],
+            [
+              36.396935,
+              36.202259
+            ],
+            [
+              36.392283,
+              36.204204
+            ],
+            [
+              36.390608,
+              36.197053
+            ],
+            [
+              36.394921,
+              36.195047
+            ],
+            [
+              36.396034,
+              36.199636
+            ],
+            [
+              36.399789,
+              36.191008
+            ],
+            [
+              36.386831,
+              36.183338
+            ],
+            [
+              36.382253,
+              36.185397
+            ],
+            [
+              36.38707,
+              36.188849
+            ],
+            [
+              36.381357,
+              36.188367
+            ],
+            [
+              36.380523,
+              36.182797
+            ],
+            [
+              36.368051,
+              36.17982
+            ],
+            [
+              36.374163,
+              36.170928
+            ],
+            [
+              36.365338,
+              36.167027
+            ],
+            [
+              36.368874,
+              36.165855
+            ],
+            [
+              36.367458,
+              36.159447
+            ],
+            [
+              36.38052,
+              36.155204
+            ],
+            [
+              36.376054,
+              36.152805
+            ],
+            [
+              36.378495,
+              36.14749
+            ],
+            [
+              36.388918,
+              36.145891
+            ],
+            [
+              36.382258,
+              36.1351
+            ],
+            [
+              36.384047,
+              36.130698
+            ],
+            [
+              36.374828,
+              36.128371
+            ],
+            [
+              36.377846,
+              36.125336
+            ],
+            [
+              36.371465,
+              36.122266
+            ],
+            [
+              36.377429,
+              36.122477
+            ],
+            [
+              36.379675,
+              36.115764
+            ],
+            [
+              36.370239,
+              36.116481
+            ],
+            [
+              36.374917,
+              36.109409
+            ],
+            [
+              36.381443,
+              36.108826
+            ],
+            [
+              36.375169,
+              36.102946
+            ],
+            [
+              36.385815,
+              36.102233
+            ],
+            [
+              36.385305,
+              36.094501
+            ],
+            [
+              36.376642,
+              36.099072
+            ],
+            [
+              36.390128,
+              36.081972
+            ],
+            [
+              36.386625,
+              36.074804
+            ],
+            [
+              36.378565,
+              36.072197
+            ],
+            [
+              36.378788,
+              36.056582
+            ],
+            [
+              36.387092,
+              36.052445
+            ],
+            [
+              36.378718,
+              36.04821
+            ],
+            [
+              36.389919,
+              36.040765
+            ],
+            [
+              36.380113,
+              36.037589
+            ],
+            [
+              36.379679,
+              36.029239
+            ],
+            [
+              36.369573,
+              36.019859
+            ],
+            [
+              36.375813,
+              36.01918
+            ],
+            [
+              36.374167,
+              36.013744
+            ],
+            [
+              36.381086,
+              36.007835
+            ],
+            [
+              36.376666,
+              36.002289
+            ],
+            [
+              36.381982,
+              35.995032
+            ],
+            [
+              36.380365,
+              35.988865
+            ],
+            [
+              36.390329,
+              35.992377
+            ],
+            [
+              36.403059,
+              35.988609
+            ],
+            [
+              36.405612,
+              35.963692
+            ],
+            [
+              36.395066,
+              35.951855
+            ],
+            [
+              36.404727,
+              35.951063
+            ],
+            [
+              36.399153,
+              35.941947
+            ],
+            [
+              36.39138,
+              35.941839
+            ],
+            [
+              36.391236,
+              35.928576
+            ],
+            [
+              36.379217,
+              35.913912
+            ],
+            [
+              36.379054,
+              35.904419
+            ],
+            [
+              36.372907,
+              35.902653
+            ],
+            [
+              36.371741,
+              35.892935
+            ],
+            [
+              36.348492,
+              35.885356
+            ],
+            [
+              36.355809,
+              35.876289
+            ],
+            [
+              36.328388,
+              35.85967
+            ],
+            [
+              36.32488,
+              35.827948
+            ],
+            [
+              36.334577,
+              35.817474
+            ],
+            [
+              36.318574,
+              35.802363
+            ],
+            [
+              36.320267,
+              35.791779
+            ],
+            [
+              36.314135,
+              35.788648
+            ],
+            [
+              36.317174,
+              35.776198
+            ],
+            [
+              36.310823,
+              35.770664
+            ],
+            [
+              36.320401,
+              35.762023
+            ],
+            [
+              36.316407,
+              35.759039
+            ],
+            [
+              36.314143,
+              35.718395
+            ],
+            [
+              36.287346,
+              35.663651
+            ],
+            [
+              36.275517,
+              35.384846
+            ],
+            [
+              36.31196,
+              35.365326
+            ],
+            [
+              36.32105,
+              35.35234
+            ],
+            [
+              36.2357,
+              35.3515
+            ],
+            [
+              36.2243,
+              35.3538
+            ],
+            [
+              36.2092,
+              35.3864
+            ],
+            [
+              36.1732,
+              35.4222
+            ],
+            [
+              36.0944,
+              35.4656
+            ],
+            [
+              36.033,
+              35.4018
+            ],
+            [
+              36.0459,
+              35.3216
+            ],
+            [
+              36.15,
+              35.27
+            ],
+            [
+              36.087341,
+              35.248143
+            ],
+            [
+              36.102104,
+              35.236646
+            ],
+            [
+              36.116867,
+              35.209161
+            ],
+            [
+              36.1203,
+              35.133387
+            ],
+            [
+              36.146169557463224,
+              35.11
+            ],
+            [
+              35.8883,
+              35.11
+            ],
+            [
+              35.894216,
+              35.12108
             ]
           ]
         ]

@@ -2059,6 +2059,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://crusaderatlas.com/lordships/fatimid-caliphate/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://crusaderatlas.com/lordships/zengid-dynasty/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://crusaderatlas.com/lordships/byzantine-empire/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://crusaderatlas.com/lordships/armenian-cilicia/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://crusaderatlas.com/sites/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>

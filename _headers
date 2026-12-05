@@ -38,6 +38,9 @@
 /lordships-bottom.webp
   Cache-Control: public, max-age=31536000, immutable
 
+/lordships-north.webp
+  Cache-Control: public, max-age=31536000, immutable
+
 /lordships-top.png
   Cache-Control: public, max-age=31536000, immutable
 

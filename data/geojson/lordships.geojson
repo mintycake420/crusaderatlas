@@ -8,7 +8,7 @@
     "license": "CC-BY-4.0",
     "version": "1.0.0",
     "generated": "2026-12-06",
-    "record_count": 32
+    "record_count": 33
   },
   "features": [
     {
@@ -3460,20 +3460,12 @@
           }
         ],
         "lord_column_header": "Count of Tripoli",
-        "note": "The County of Tripoli was independent of the Kingdom of Jerusalem but allied to it; its final decades were spent under the Antiochene Princes of Tripoli. Tripoli fell to the Mamluk sultan Qalawun on 27 April 1289, two years before the loss of Acre. Borders c. 1165: the inland frontier leaves out Rafaniya and Montferrand, lost in 1137, and the Beqaa valley."
+        "note": "The County of Tripoli was independent of the Kingdom of Jerusalem but allied to it; its final decades were spent under the Antiochene Princes of Tripoli. Tripoli fell to the Mamluk sultan Qalawun on 27 April 1289, two years before the loss of Acre. Borders c. 1165: the inland frontier leaves out Rafaniya and Montferrand, lost in 1137, and the Beqaa valley. The northern edge, in the mountains, follows Th. Menke's line for the territory of the Assassins, which leaves their castle of al-Kahf outside the county."
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
-            [
-              35.672923,
-              33.913204
-            ],
-            [
-              35.638962,
-              33.935385
-            ],
             [
               35.577164,
               33.945069
@@ -3559,15 +3551,39 @@
               35.11
             ],
             [
-              36.14617,
+              36.03253,
               35.11
             ],
             [
-              36.149826,
-              35.086765
+              36.0212,
+              35.0666
             ],
             [
-              36.115494,
+              36.0009,
+              35.035
+            ],
+            [
+              35.9941,
+              35.0034
+            ],
+            [
+              36.0033,
+              34.9432
+            ],
+            [
+              36.0289,
+              34.9241
+            ],
+            [
+              36.1101,
+              34.9269
+            ],
+            [
+              36.1434,
+              34.9521
+            ],
+            [
+              36.182248,
               34.977971
             ],
             [
@@ -3575,8 +3591,12 @@
               34.977971
             ],
             [
-              36.228447,
-              34.990347
+              36.214014,
+              34.985975
+            ],
+            [
+              36.237748,
+              34.988393
             ],
             [
               36.2784,
@@ -3693,6 +3713,14 @@
             [
               35.672923,
               33.913204
+            ],
+            [
+              35.638962,
+              33.935385
+            ],
+            [
+              35.577164,
+              33.945069
             ]
           ]
         ]
@@ -8054,7 +8082,7 @@
           }
         ],
         "lord_column_header": "Ruler",
-        "note": "Shown c. 1165. The outer line, on the north, the east and the desert side, is traced from W. & A. K. Johnston's map “Kingdom of the Atabegs, A.D. 1160” (R. L. Poole, Historical Atlas of Modern Europe, 1902, plate 79), the dated map nearest to 1165. The frontier with the Latin states is the atlas's own line for c. 1165. Two edges are where that plate ends, not a frontier it draws: the eastern one, beyond Irbil, and the southern one, just below Bosra. The plate leaves Palmyra and Rahba outside, although the written record gives both to Nur ad-Din at this date, as part of the fief of his lieutenant Shirkuh. It also leaves out Marash, Malatya and the Artuqid towns of Amid, Mardin and Hisn Kayfa. Aintab and Behesni, which it includes, changed hands more than once between 1155 and 1173, and Qal'at Ja'bar, which lies on its line, was Uqaylid until 1168. The pocket of the coastal mountains between Antioch and Tripoli was not Nur ad-Din's: the Nizari Isma'ilis (the Assassins) held castles there, among them Qadmus and Masyaf. The Wikimedia Commons map “Crusader states 1165” letters them without a territory, and so does this map."
+        "note": "Shown c. 1165. The outer line, on the north, the east and the desert side, is traced from W. & A. K. Johnston's map “Kingdom of the Atabegs, A.D. 1160” (R. L. Poole, Historical Atlas of Modern Europe, 1902, plate 79), the dated map nearest to 1165. The frontier with the Latin states is the atlas's own line for c. 1165. Two edges are where that plate ends, not a frontier it draws: the eastern one, beyond Irbil, and the southern one, just below Bosra. The plate leaves Palmyra and Rahba outside, although the written record gives both to Nur ad-Din at this date, as part of the fief of his lieutenant Shirkuh. It also leaves out Marash, Malatya and the Artuqid towns of Amid, Mardin and Hisn Kayfa. Aintab and Behesni, which it includes, changed hands more than once between 1155 and 1173, and Qal'at Ja'bar, which lies on its line, was Uqaylid until 1168. The coastal mountains between Antioch and Tripoli were not Nur ad-Din's: the Nizari Isma'ilis (the Assassins) held castles there, among them Qadmus and Masyaf. Their territory is drawn separately and has its own panel."
       },
       "geometry": {
         "type": "Polygon",
@@ -8073,16 +8101,8 @@
               32.519026
             ],
             [
-              35.958016,
-              32.558357
-            ],
-            [
               35.957565,
               32.558967
-            ],
-            [
-              35.957423,
-              32.559713
             ],
             [
               35.945419,
@@ -8325,16 +8345,8 @@
               33.67064
             ],
             [
-              35.83361,
-              33.724783
-            ],
-            [
               35.831909,
               33.742613
-            ],
-            [
-              35.836513,
-              33.769832
             ],
             [
               35.838089,
@@ -8353,10 +8365,6 @@
               33.809553
             ],
             [
-              35.863935,
-              33.812457
-            ],
-            [
               35.8493,
               33.815751
             ],
@@ -8371,10 +8379,6 @@
             [
               35.8616,
               33.955
-            ],
-            [
-              35.902854,
-              34.01698
             ],
             [
               35.9032,
@@ -8425,10 +8429,6 @@
               34.3721
             ],
             [
-              36.207648,
-              34.482844
-            ],
-            [
               36.2072,
               34.4895
             ],
@@ -8441,16 +8441,8 @@
               34.5516
             ],
             [
-              36.267305,
-              34.606065
-            ],
-            [
               36.267,
               34.6096
-            ],
-            [
-              36.268919,
-              34.612585
             ],
             [
               36.3136,
@@ -8481,176 +8473,196 @@
               34.8717
             ],
             [
-              36.387484,
-              34.875895
-            ],
-            [
               36.3754,
               34.938
             ],
             [
-              36.3601,
-              34.9704
+              36.369739,
+              34.949989
             ],
             [
-              36.317817,
-              34.955205
+              36.368621,
+              34.95269
             ],
             [
-              36.3153,
-              34.9543
+              36.367771,
+              34.955488
             ],
             [
-              36.31271,
-              34.954967
+              36.367197,
+              34.958355
             ],
             [
-              36.297601,
-              34.958859
+              36.366905,
+              34.961264
             ],
             [
-              36.2955,
-              34.9594
+              36.366898,
+              34.964187
             ],
             [
-              36.294002,
-              34.960969
+              36.367176,
+              34.967098
             ],
             [
-              36.282005,
-              34.973526
+              36.367735,
+              34.969968
             ],
             [
-              36.280112,
-              34.975508
+              36.368572,
+              34.972769
             ],
             [
-              36.2784,
-              34.9773
+              36.369677,
+              34.975476
             ],
             [
-              36.2784,
-              34.978579
+              36.37104,
+              34.978063
             ],
             [
-              36.2784,
-              34.97985
+              36.372648,
+              34.980504
             ],
             [
-              36.228447,
-              34.990347
+              36.374487,
+              34.982778
             ],
             [
-              36.187592,
-              34.977971
+              36.376538,
+              34.984861
             ],
             [
-              36.144578,
-              34.977971
+              36.378782,
+              34.986735
             ],
             [
-              36.115494,
-              34.977971
+              36.381198,
+              34.988382
             ],
             [
-              36.124246,
-              35.005707
+              36.383763,
+              34.989786
             ],
             [
-              36.149826,
-              35.086765
+              36.386452,
+              34.990933
             ],
             [
-              36.14617,
-              35.11
+              36.38924,
+              34.991813
             ],
             [
-              36.124312,
-              35.12976
+              36.392101,
+              34.992418
             ],
             [
-              36.1203,
-              35.133387
+              36.395007,
+              34.992741
             ],
             [
-              36.120055,
-              35.13879
+              36.4346,
+              34.9952
             ],
             [
-              36.116867,
-              35.209161
+              36.4324,
+              35.0269
             ],
             [
-              36.106064,
-              35.229274
+              36.4214,
+              35.0618
             ],
             [
-              36.102104,
-              35.236646
+              36.4016,
+              35.0998
             ],
             [
-              36.087341,
-              35.248143
+              36.3674,
+              35.1253
             ],
             [
-              36.117501,
-              35.258664
+              36.3139,
+              35.1319
             ],
             [
-              36.15,
-              35.27
+              36.293,
+              35.1541
             ],
             [
-              36.052967,
-              35.318097
+              36.2777,
+              35.1922
             ],
             [
-              36.0459,
-              35.3216
+              36.2722,
+              35.2397
             ],
             [
-              36.044647,
-              35.329388
+              36.2666,
+              35.2873
             ],
             [
-              36.034192,
-              35.394387
+              36.269246,
+              35.324265
             ],
             [
-              36.033,
-              35.4018
+              36.269606,
+              35.327221
             ],
             [
-              36.038207,
-              35.40721
+              36.270257,
+              35.330127
             ],
             [
-              36.08458,
-              35.455396
+              36.271193,
+              35.332954
             ],
             [
-              36.0944,
-              35.4656
+              36.272404,
+              35.335674
             ],
             [
-              36.106805,
-              35.458768
+              36.273879,
+              35.338261
             ],
             [
-              36.1732,
-              35.4222
+              36.275604,
+              35.340688
             ],
             [
-              36.2092,
-              35.3864
+              36.27756,
+              35.342933
             ],
             [
-              36.2243,
-              35.3538
+              36.27973,
+              35.344973
             ],
             [
-              36.2357,
-              35.3515
+              36.282091,
+              35.346787
+            ],
+            [
+              36.28462,
+              35.348359
+            ],
+            [
+              36.287293,
+              35.349672
+            ],
+            [
+              36.290082,
+              35.350714
+            ],
+            [
+              36.292961,
+              35.351474
+            ],
+            [
+              36.295902,
+              35.351945
+            ],
+            [
+              36.298874,
+              35.352122
             ],
             [
               36.32105,
@@ -8669,20 +8681,8 @@
               35.384846
             ],
             [
-              36.275971,
-              35.395555
-            ],
-            [
-              36.287334,
-              35.663378
-            ],
-            [
               36.287346,
               35.663651
-            ],
-            [
-              36.287466,
-              35.663896
             ],
             [
               36.314143,
@@ -8721,10 +8721,6 @@
               35.776198
             ],
             [
-              36.316476,
-              35.779057
-            ],
-            [
               36.314135,
               35.788648
             ],
@@ -8737,24 +8733,12 @@
               35.791779
             ],
             [
-              36.319797,
-              35.794715
-            ],
-            [
               36.318574,
               35.802363
             ],
             [
-              36.324453,
-              35.807914
-            ],
-            [
               36.334577,
               35.817474
-            ],
-            [
-              36.32925,
-              35.823227
             ],
             [
               36.32488,
@@ -9217,16 +9201,8 @@
               36.228248
             ],
             [
-              36.368573,
-              36.229446
-            ],
-            [
               36.367832,
               36.229533
-            ],
-            [
-              36.374932,
-              36.238049
             ],
             [
               36.37536,
@@ -9251,10 +9227,6 @@
             [
               36.368854,
               36.242303
-            ],
-            [
-              36.368212,
-              36.24198
             ],
             [
               36.361057,
@@ -9325,10 +9297,6 @@
               36.563176
             ],
             [
-              36.430289,
-              36.572462
-            ],
-            [
               36.429584,
               36.578015
             ],
@@ -9343,10 +9311,6 @@
             [
               36.456128,
               36.599
-            ],
-            [
-              36.481325,
-              36.626965
             ],
             [
               36.48205,
@@ -9369,16 +9333,8 @@
               36.643682
             ],
             [
-              36.516698,
-              36.644511
-            ],
-            [
               36.52096,
               36.644774
-            ],
-            [
-              36.518953,
-              36.645009
             ],
             [
               36.507572,
@@ -9397,16 +9353,8 @@
               36.661794
             ],
             [
-              36.586398,
-              36.661912
-            ],
-            [
               36.565152,
               36.66363
-            ],
-            [
-              36.589212,
-              36.668863
             ],
             [
               36.589274,
@@ -31751,6 +31699,476 @@
                 16.199718,
                 43.079413
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "assassins-nizari-ismaili-state",
+        "name": "Assassins (Nizari Ismaili State)",
+        "kind": "external_polity",
+        "capital": null,
+        "parent": null,
+        "style": {
+          "fill": "#b4aca1"
+        },
+        "coat_of_arms": null,
+        "photo": null,
+        "description": [
+          "The Nizari Isma'ilis were a Shi'a community led from the castle of Alamut in Persia; Latin writers called them the Assassins. Their first attempts to win a base in Syria were made in the cities and failed. Banias, which the atabeg Toghtekin of Damascus gave them in 1126, was handed over to the Franks in 1129, after their followers in Damascus had been massacred. They turned instead to the Jabal Bahra, the coastal mountains between the Principality of Antioch and the County of Tripoli. Qadmus was bought in 1132–33 from Sayf al-Mulk ibn Amrun and al-Kahf from his son Musa in 1138, and in 1140–41 Masyaf was taken from the man who held it for the Banu Munqidh of Shaizar. Khawabi, Rusafa, Maniqa and Qulay'a followed at about the same time.",
+          "In 1165 the community was passing into the hands of its most famous leader. Rashid ad-Din Sinan had been sent from Alamut in 1162 by its lord, Hasan II. He lived at first at al-Kahf, the residence of the chief da'i Abu Muhammad, and took over the leadership when Abu Muhammad died. Sinan rebuilt Rusafa and Khawabi and added Ulayqa to the castles. William of Tyre reckoned the Assassins of Syria at ten castles and 60,000 people. Their dealings with the Franks ran both ways. An Assassin contingent under Ali ibn Wafa died fighting beside Raymond of Poitiers at Inab in 1149, and in 1152 Raymond II of Tripoli was stabbed to death at the south gate of his own city, the first Christian ruler they killed. They paid the Templars a yearly tribute, which William of Tyre put at two thousand gold pieces.",
+          "About 1173 Sinan sent envoys to King Amalric, offering an alliance in exchange for an end to the tribute. The Templar Walter du Mesnil killed them on their way home. Two attempts on Saladin's life followed, the first during his siege of Aleppo and the second in 1176, and Saladin laid siege to Masyaf before withdrawing under a truce mediated by the emir of Hama. On 28 April 1192 two Assassins killed Conrad of Montferrat at Tyre. Sinan died at al-Kahf in 1193. The castles kept their independence until the Mamluk sultan Baybars took them one by one: Masyaf in 1270, Ulayqa and Rusafa in 1271, Khawabi, Qulay'a, Maniqa and Qadmus by May 1273, and al-Kahf, the last, in July 1273."
+        ],
+        "lords": [
+          {
+            "name": "Hasan II (lord of Alamut)",
+            "reign": "1162–1166",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hassan_II_of_Alamut"
+          },
+          {
+            "name": "Abu Muhammad (chief da'i)",
+            "reign": "until his death, in a year that is not recorded",
+            "wikipedia": null
+          },
+          {
+            "name": "Rashid ad-Din Sinan (chief da'i)",
+            "reign": "in Syria from 1162; died 1193",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rashid_ad-Din_Sinan"
+          }
+        ],
+        "lord_column_header": "Lord of Alamut and chief da'i in Syria",
+        "note": "Shown c. 1165. The eastern line, toward Shaizar and Hama, is traced from Th. Menke's map “Syrien zur Zeit der Kreuzzüge” (Spruner-Menke, Hand-Atlas, no. 85, imprinted 1871), which tints a territory “Assassinen” between Antioch and Tripoli and names Aleika (Ulayqa), Kadmus, Masjat and El Kahf inside it. That map is not dated to a single year. G. A. Smith's Atlas of the Historical Geography of the Holy Land (1915) draws almost the same territory. The line with the County of Tripoli is Menke's as well: the county is trimmed to it, which puts al-Kahf inside this territory. Two castles that the written record gives to the Nizaris at this date fit that line less well: Khawabi lies on it, and Qulay'a is about four kilometres south of it, inside the county. On the west and north the border is this atlas's own line for the Principality of Antioch c. 1165, which is not adjusted here; Maniqa falls on it. Abu Qubays, east of Menke's line, is drawn as Zengid: the Nizaris bought it in the 1130s or 1140s, and it was no longer theirs by 1175. The sources do not agree on a single seat in 1165: Masyaf was the chief fortress after its capture, Abu Muhammad and at first Sinan lived at al-Kahf, and Benjamin of Tudela, by 1167, names Qadmus. The Syrian Nizaris were a branch of the community ruled from Alamut, and their chief da'is were sent from there. Dates follow F. Daftary and A. Nanji, “The Ismailis and their Role in the History of Medieval Syria and the Near East” (Institute of Ismaili Studies), which dates Saladin's siege of Masyaf to 1175; the Masyaf Castle article on Wikipedia gives May 1176."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.317817,
+              34.955205
+            ],
+            [
+              36.3153,
+              34.9543
+            ],
+            [
+              36.31271,
+              34.954967
+            ],
+            [
+              36.297601,
+              34.958859
+            ],
+            [
+              36.2955,
+              34.9594
+            ],
+            [
+              36.294002,
+              34.960969
+            ],
+            [
+              36.280112,
+              34.975508
+            ],
+            [
+              36.2784,
+              34.9773
+            ],
+            [
+              36.2784,
+              34.978579
+            ],
+            [
+              36.2784,
+              34.97985
+            ],
+            [
+              36.237749,
+              34.988393
+            ],
+            [
+              36.237748,
+              34.988393
+            ],
+            [
+              36.214014,
+              34.985975
+            ],
+            [
+              36.187592,
+              34.977971
+            ],
+            [
+              36.182248,
+              34.977971
+            ],
+            [
+              36.1434,
+              34.9521
+            ],
+            [
+              36.112445,
+              34.928674
+            ],
+            [
+              36.1101,
+              34.9269
+            ],
+            [
+              36.107161,
+              34.926799
+            ],
+            [
+              36.032679,
+              34.92423
+            ],
+            [
+              36.0289,
+              34.9241
+            ],
+            [
+              36.02587,
+              34.926361
+            ],
+            [
+              36.007502,
+              34.940065
+            ],
+            [
+              36.0033,
+              34.9432
+            ],
+            [
+              36.002508,
+              34.948383
+            ],
+            [
+              35.9941,
+              35.0034
+            ],
+            [
+              36.0009,
+              35.035
+            ],
+            [
+              36.0212,
+              35.0666
+            ],
+            [
+              36.028913,
+              35.096145
+            ],
+            [
+              36.03253,
+              35.11
+            ],
+            [
+              36.046849,
+              35.11
+            ],
+            [
+              36.14617,
+              35.11
+            ],
+            [
+              36.124312,
+              35.12976
+            ],
+            [
+              36.1203,
+              35.133387
+            ],
+            [
+              36.120055,
+              35.13879
+            ],
+            [
+              36.116867,
+              35.209161
+            ],
+            [
+              36.106064,
+              35.229274
+            ],
+            [
+              36.102104,
+              35.236646
+            ],
+            [
+              36.087341,
+              35.248143
+            ],
+            [
+              36.117501,
+              35.258664
+            ],
+            [
+              36.15,
+              35.27
+            ],
+            [
+              36.052967,
+              35.318097
+            ],
+            [
+              36.0459,
+              35.3216
+            ],
+            [
+              36.044647,
+              35.329388
+            ],
+            [
+              36.034192,
+              35.394387
+            ],
+            [
+              36.033,
+              35.4018
+            ],
+            [
+              36.038207,
+              35.40721
+            ],
+            [
+              36.08458,
+              35.455396
+            ],
+            [
+              36.091128,
+              35.4622
+            ],
+            [
+              36.0944,
+              35.4656
+            ],
+            [
+              36.100647,
+              35.462159
+            ],
+            [
+              36.106805,
+              35.458768
+            ],
+            [
+              36.1732,
+              35.4222
+            ],
+            [
+              36.2092,
+              35.3864
+            ],
+            [
+              36.2243,
+              35.3538
+            ],
+            [
+              36.2357,
+              35.3515
+            ],
+            [
+              36.268815,
+              35.351826
+            ],
+            [
+              36.298874,
+              35.352122
+            ],
+            [
+              36.295902,
+              35.351945
+            ],
+            [
+              36.292961,
+              35.351474
+            ],
+            [
+              36.290082,
+              35.350714
+            ],
+            [
+              36.287293,
+              35.349672
+            ],
+            [
+              36.28462,
+              35.348359
+            ],
+            [
+              36.282091,
+              35.346787
+            ],
+            [
+              36.27973,
+              35.344973
+            ],
+            [
+              36.27756,
+              35.342933
+            ],
+            [
+              36.275604,
+              35.340688
+            ],
+            [
+              36.273879,
+              35.338261
+            ],
+            [
+              36.272404,
+              35.335674
+            ],
+            [
+              36.271193,
+              35.332954
+            ],
+            [
+              36.270257,
+              35.330127
+            ],
+            [
+              36.269606,
+              35.327221
+            ],
+            [
+              36.269246,
+              35.324265
+            ],
+            [
+              36.2666,
+              35.2873
+            ],
+            [
+              36.2722,
+              35.2397
+            ],
+            [
+              36.2777,
+              35.1922
+            ],
+            [
+              36.293,
+              35.1541
+            ],
+            [
+              36.3139,
+              35.1319
+            ],
+            [
+              36.3674,
+              35.1253
+            ],
+            [
+              36.4016,
+              35.0998
+            ],
+            [
+              36.4214,
+              35.0618
+            ],
+            [
+              36.4324,
+              35.0269
+            ],
+            [
+              36.4346,
+              34.9952
+            ],
+            [
+              36.395007,
+              34.992741
+            ],
+            [
+              36.392101,
+              34.992418
+            ],
+            [
+              36.38924,
+              34.991813
+            ],
+            [
+              36.386452,
+              34.990933
+            ],
+            [
+              36.383763,
+              34.989786
+            ],
+            [
+              36.381198,
+              34.988382
+            ],
+            [
+              36.378782,
+              34.986735
+            ],
+            [
+              36.376538,
+              34.984861
+            ],
+            [
+              36.374487,
+              34.982778
+            ],
+            [
+              36.372648,
+              34.980504
+            ],
+            [
+              36.37104,
+              34.978063
+            ],
+            [
+              36.369677,
+              34.975476
+            ],
+            [
+              36.368572,
+              34.972769
+            ],
+            [
+              36.367735,
+              34.969968
+            ],
+            [
+              36.367176,
+              34.967098
+            ],
+            [
+              36.366898,
+              34.964187
+            ],
+            [
+              36.366905,
+              34.961264
+            ],
+            [
+              36.367197,
+              34.958355
+            ],
+            [
+              36.367771,
+              34.955488
+            ],
+            [
+              36.368621,
+              34.95269
+            ],
+            [
+              36.369739,
+              34.949989
+            ],
+            [
+              36.3601,
+              34.9704
+            ],
+            [
+              36.317817,
+              34.955205
             ]
           ]
         ]

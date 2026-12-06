@@ -5,7 +5,7 @@
 //   everything else (tiles, unpkg, fonts) → network passthrough (their own caches handle it)
 //
 // Bump CACHE_VERSION whenever you ship a breaking change to this file.
-const CACHE_VERSION = "atlas-v50";
+const CACHE_VERSION = "atlas-v51";
 const HTML_CACHE = CACHE_VERSION + "-html";
 const ASSET_CACHE = CACHE_VERSION + "-assets";
 
@@ -34,7 +34,7 @@ function isHtmlRequest(req, url) {
 
 function isAssetRequest(url) {
   const path = url.pathname;
-  if (/^\/lordships-(top|bottom|north)\.(webp|png)$/i.test(path)) return false;
+  if (/^\/lordships-(top|bottom|north|wide)\.(webp|png)$/i.test(path)) return false;
   if (path.startsWith("/fortress-pics/") || path.startsWith("/coat-of-arms/")) return true;
   return /\.(png|webp|jpe?g|svg|ico)$/i.test(path);
 }
